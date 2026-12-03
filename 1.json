@@ -1,5 +1,5 @@
 {
-  "spider": "https://s1.tuoguanyun.cn/autoupload/f/eix3x/20261201/Cqtp/0X0/easy12.01.png;md5;aa08f91ddf5518934a6f13948f0974ba",
+  "spider": "https://s1.tuoguanyun.cn/autoupload/f/eix3x/20261203/jSVh/0X0/easy12.02.png;md5;c6b30559d6070466f8d4c34ae7ef46f7",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/logo.png",
   "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
@@ -135,16 +135,6 @@
       "changeable": 1
     },
     {
-      "key": "枫叶影视",
-      "name": "红枫 | 免扫2K",
-      "type": 3,
-      "api": "csp_AppFENGYE",
-      "searchable": 1,
-      "changeable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "热播影视",
       "name": "热映 | 免扫2K",
       "type": 3,
@@ -218,7 +208,7 @@
     },
     {
       "key": "大马猴影视",
-      "name": "巨猿 | 免扫4K",
+      "name": "巨猿 | 免扫2K",
       "type": 3,
       "api": "csp_App3Q",
       "ext": {
@@ -565,16 +555,6 @@
       "changeable": 1
     },
     {
-      "key": "旺旺影视",
-      "name": "兴旺 | 影视",
-      "type": 3,
-      "api": "csp_Wwys",
-      "ext": "https://vip.wwgz.cn:5200",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
       "key": "独播影视",
       "name": "独映 | 影视",
       "type": 3,
@@ -666,15 +646,6 @@
       "changeable": 1
     },
     {
-      "key": "稀饭动漫",
-      "name": "米粥 | 动漫",
-      "type": 3,
-      "api": "csp_AnimeXifan",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
       "key": "巴士动漫",
       "name": "公交 | 动漫",
       "type": 3,
@@ -754,13 +725,13 @@
       "ext": "https://dm84.net"
     },
     {
-      "key": "枫叶影院PY",
-      "name": "枫叶影院",
-      "api": "https://gitee.com/kevin0973/lc/raw/master/lib/%E6%9E%AB%E5%8F%B6%E5%BD%B1%E9%99%A2.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
+      "key": "枫叶",
+      "name": "枫叶 • 秒播",
       "type": 3,
+      "api": "csp_AppFENGYE",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
       "changeable": 1
     },
     {
@@ -1241,6 +1212,44 @@
       "changeable": 1
     },
     {
+      "key": "csp_xBPQ_疯狗",
+      "name": "🐕┃疯狗┃2K",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://jihulab.com/wanda/4k/-/raw/main/json/%E7%96%AF%E7%8B%97%E5%BD%B1%E8%A7%86.json",
+      "changeable": 1
+    },
+    {
+      "key": "xbpq_喵次元",
+      "name": "喵喵┃动漫",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "简介": "宝盒提醒您请勿相信影片中的广告，以免上当受骗❗️+剧情介绍：&&</p >",
+        "分类url": "https://www.catwcy.com/show/{cateId}/by/{by}/class/{class}/lang/{lang}/letter/{letter}/page/{catePg}/year/{year}.html",
+        "分类": "日本动漫$1#动漫电影$2#欧美动漫$25#4K专区$26",
+        "搜索url": "/search.html?wd={wd}"
+      },
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "csp_歪片",
+      "name": "🌋┃歪片┃2K",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://jihulab.com/dimaston1/4k/-/raw/main/json/%E6%AD%AA%E7%89%87%E6%98%9F%E7%90%83.json",
+      "changeable": 1
+    },
+    {
       "key": "本地",
       "name": "本地视频 | 10.8",
       "type": 3,
@@ -1514,13 +1523,23 @@
       "timeout": 60
     },
     {
+      "key": "立播",
+      "name": "立即播 | 4K",
+      "type": 3,
+      "api": "csp_Libvio",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": "https://www.libvio.to",
+      "timeout": 60,
+      "changeable": 1
+    },
+    {
       "key": "茉莉",
       "name": "素馨 | 4K",
       "type": 3,
       "api": "csp_HDmoli",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
       "ext": {
         "site": [
           "https://www.hdmoli.me",
@@ -1679,20 +1698,6 @@
       },
       "timeout": 60,
       "changeable": 0
-    },
-    {
-      "key": "荐片",
-      "name": "推影 | 磁力",
-      "api": "csp_JianPian",
-      "type": 3,
-      "ext": {
-        "site": [
-          "https://www.zxfmj.com"
-        ]
-      },
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
     },
     {
       "key": "美剧迷",
@@ -2707,16 +2712,6 @@
       "quickSearch": 0
     },
     {
-      "key": "275听书",
-      "name": "275听书",
-      "type": 3,
-      "api": "https://gitee.com/kevin0973/lc/raw/master/lib/275%E5%90%AC%E4%B9%A6.py",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0
-    },
-    {
       "key": "戏 曲",
       "name": "🎈国粹戏曲",
       "type": 3,
@@ -2725,6 +2720,16 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/yueer/yueera/-/raw/main/9.25/vip/Blixq.json"
+    },
+    {
+      "key": "275听书",
+      "name": "275听书",
+      "type": 3,
+      "api": "https://gitee.com/kevin0973/lc/raw/master/lib/275%E5%90%AC%E4%B9%A6.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 0
     },
     {
       "key": "戏曲",
@@ -2758,6 +2763,13 @@
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
     {
+      "name": "🌐Guovin ┃ 全网聚合",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.txt",
+      "playerType": 1,
+      "ua": "okhttp/3.15"
+    },
+    {
       "name": "📺EasyTV ┃ 熵侦卫视",
       "type": 0,
       "url": "https://easyzz.dpdns.org/api/tv.png",
@@ -2766,23 +2778,9 @@
       "playerType": 2
     },
     {
-      "name": "🌐Guovin ┃ 全网聚合",
-      "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.txt",
-      "playerType": 1,
-      "ua": "okhttp/3.15"
-    },
-    {
       "name": "🎙️YY轮播 ┃ 影视公网",
       "type": 0,
       "url": "https://sub.ottiptv.cc/yylunbo.m3u",
-      "playerType": 1,
-      "ua": "okhttp/3.15"
-    },
-    {
-      "name": "🐯虎牙 ┃ 一起看公网",
-      "type": 0,
-      "url": "https://sub.ottiptv.cc/huyayqk.m3u",
       "playerType": 1,
       "ua": "okhttp/3.15"
     },
@@ -2794,6 +2792,13 @@
       "ua": "okhttp/3.15"
     },
     {
+      "name": "🐯虎牙 ┃ 一起看公网",
+      "type": 0,
+      "url": "https://sub.ottiptv.cc/huyayqk.m3u",
+      "playerType": 1,
+      "ua": "okhttp/3.15"
+    },
+    {
       "name": "🍚饭太硬 ┃ 精选频道",
       "type": 0,
       "url": "https://nos.netease.com/ysf/3d75a78a0fc7ede372c03598d6d10367.m3u",
@@ -2801,9 +2806,9 @@
       "ua": "okhttp/3.15"
     },
     {
-      "name": "📡自动更新 ┃ 全国电视",
+      "name": "🎵音乐台 ┃ 现场MV",
       "type": 0,
-      "url": "https://z.szyyds.cn/iptv",
+      "url": "https://szyyds.cn/tv/live/yy.txt",
       "playerType": 1,
       "ua": "okhttp/3.15"
     },
@@ -2864,39 +2869,9 @@
       "url": "Web"
     },
     {
-      "name": "okjx",
+      "name": "冰豆",
       "type": 0,
-      "url": "https://okjx.cc/?url=",
-      "ext": {
-        "header": {
-          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
-        }
-      }
-    },
-    {
-      "name": "红茶",
-      "type": 0,
-      "url": "https://jx.4kdv.com/?url=",
-      "ext": {
-        "header": {
-          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
-        }
-      }
-    },
-    {
-      "name": "CK",
-      "type": 0,
-      "url": "https://www.ckplayer.vip/jiexi/?url=",
-      "ext": {
-        "header": {
-          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
-        }
-      }
-    },
-    {
-      "name": "M3U8",
-      "type": 0,
-      "url": "https://jx.m3u8.tv/jiexi/?url=",
+      "url": "https://bd.jx.cn/?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -2914,29 +2889,9 @@
       }
     },
     {
-      "name": "冰豆",
+      "name": "CK",
       "type": 0,
-      "url": "https://bd.jx.cn/?url=",
-      "ext": {
-        "header": {
-          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
-        }
-      }
-    },
-    {
-      "name": "云解",
-      "type": 0,
-      "url": "https://yparse.ik9.cc/index.php?url=",
-      "ext": {
-        "header": {
-          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
-        }
-      }
-    },
-    {
-      "name": "8090",
-      "type": 0,
-      "url": "https://www.8090g.cn/?url=",
+      "url": "https://www.ckplayer.vip/jiexi/?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -2954,9 +2909,59 @@
       }
     },
     {
-      "name": "淘片",
+      "name": "8090",
       "type": 0,
-      "url": "https://jx.yparse.com/index.php?url=",
+      "url": "https://www.8090g.cn/?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+        }
+      }
+    },
+    {
+      "name": "okjx",
+      "type": 0,
+      "url": "https://okjx.cc/?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+        }
+      }
+    },
+    {
+      "name": "诺讯",
+      "type": 0,
+      "url": "https://www.nxflv.com/?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+        }
+      }
+    },
+    {
+      "name": "红茶",
+      "type": 0,
+      "url": "https://jx.4kdv.com/?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+        }
+      }
+    },
+    {
+      "name": "云解",
+      "type": 0,
+      "url": "https://yparse.ik9.cc/index.php?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+        }
+      }
+    },
+    {
+      "name": "ikun",
+      "type": 0,
+      "url": "https://jx.hls.one/?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -2974,9 +2979,9 @@
       }
     },
     {
-      "name": "七七",
+      "name": "淘片",
       "type": 0,
-      "url": "https://jx.77flv.cc/?url=",
+      "url": "https://jx.yparse.com/index.php?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
