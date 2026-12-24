@@ -11,7 +11,7 @@
 [![接口状态](https://img.shields.io/badge/接口状态-高速存活-brightgreen?style=flat-square)](https://github.com/niubihu1/tvbox)
 [![精选站源](https://img.shields.io/badge/精选站源-198%20站-blue?style=flat-square)](./1.json)
 [![聚搜支持](https://img.shields.io/badge/聚搜换源-146%20站-ff69b4?style=flat-square)](./1.json)
-[![公网直播](https://img.shields.io/badge/直播线路-14%20路%20(9公网)-orange?style=flat-square)](./live.txt)
+[![公网直播](https://img.shields.io/badge/直播线路-13%20路%20(8公网)-orange?style=flat-square)](./live.txt)
 [![安全门禁](https://img.shields.io/badge/Gatekeeper-10%20项全过-red?style=flat-square)](./1.json)
 
 [🚀 一键订阅](#-订阅地址) · [✨ 核心优势](#-为什么选择牛虎) · [📊 接口构成](#-接口构成) · [📥 客户端下载](#-客户端下载) · [📖 三步导入](#-三步导入) · [💡 常见问题](#-常见问题)
@@ -94,15 +94,15 @@ https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.jso
 
 ## 📊 接口构成
 
-基于 `EasyTV`（`easy12.23-1.png`）纯单 Spider 原生 DEX 底座（0 外挂 Jar），从全网 **200+** 存活单仓、**2,000+** 候选站源中自动测活、去重与剔除死链后组装而成：
+基于 `EasyTV`（`easy12.24.png`）纯单 Spider 原生 DEX 底座（0 外挂 Jar），从全网 **200+** 存活单仓、**2,000+** 候选站源中自动测活、去重与剔除死链后组装而成：
 
 | 模块 | 当前规格 | 核心说明 |
 | :--- | :--- | :--- |
 | **点播站源** | **198 站**（177 可搜 / 146 聚搜） | 在线免登 **98** + 4K 网盘 **39** + 无广告 CMS 采集 **22** + 特色专区 **39** |
 | **首屏排位** | **豆瓣开屏 + 配置中心 + 旗舰在线连环阵** | `#0 豆瓣热播`、`#1 配置中心`、`#2 厂长影视` + 优质免登秒播旗舰矩阵 |
-| **Spider 核心** | **`easy12.23-1.png` 官方直连 CDN（0 外挂 Jar）** | 腾讯云 EdgeOne 官方极速直连 CDN（附 `;md5;` 指纹），本地与仓库高可用双轨备份，免疫反代屏蔽 |
+| **Spider 核心** | **`easy12.24.png` 官方直连 CDN（0 外挂 Jar）** | 腾讯云 EdgeOne 官方极速直连 CDN（附 `;md5;` 指纹），本地与仓库高可用双轨备份，免疫反代屏蔽 |
 | **外部脚本库** | **`JS / PY / JSON` 规则全量自托管镜像** | 同步自托管镜像全部官方脚本与课堂规则，彻底消除外部域名单点失效 |
-| **电视直播** | **14 路直播列表** / [`live.txt`](./live.txt) 1,999 流 | 含 **9 路实测可用公网直播** + 5 路本地飞羊（`127.0.0.1:35457`），带 EPG/台标 |
+| **电视直播** | **13 路直播列表** / [`live.txt`](./live.txt) 1,999 流 | 含 **8 路实测可用公网直播** + 5 路本地飞羊（`127.0.0.1:35457`），带 EPG/台标 |
 | **视频解析** | **15 路** | 首位通用 `Web` 聚合 + **14 路测速优选解析**（已自动过滤失效 `type: 1` 接口） |
 | **观影配套** | **弹幕 + 去广告 + DoH** | 原生 `9978` 实时弹幕、**6 条**去广告切片规则、**7 组**抗污染 DoH |
 | **工程兼容** | **零重复 Key · 零相对路径 · 全 ASCII URL** | `dupK=0`、`rel=0`、`nonAsc=0`，老旧盒子 OkHttp 稳定加载不崩溃 |
