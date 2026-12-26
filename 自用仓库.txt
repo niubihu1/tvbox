@@ -27,7 +27,7 @@
         },
         {
             "name": "🍵荷城茶秀 ┃ 道长经典 [9ms]",
-            "url": "https://ghfast.top/https://raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx.json"
+            "url": "https://gh-proxy.org/https://raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx.json"
         },
         {
             "name": "⚡俊宇线路 ┃ 蓝光秒播 [2291ms]",
