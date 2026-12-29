@@ -855,6 +855,19 @@
       "changeable": 1
     },
     {
+      "key": "布布",
+      "name": "🐷布布",
+      "type": 3,
+      "api": "https://meow.668yun.top/api/s/v0Xfu7h1qtUVcXDSvxUvp3gh5BW8E5co/%E8%BF%99%E6%98%AF%E5%B8%83%E5%B8%83.py",
+      "style": {
+        "type": "rect",
+        "ratio": 1.33
+      },
+      "changeable": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
       "key": "✨YY影视✨",
       "name": "UU|影视",
       "type": 3,
@@ -1195,22 +1208,6 @@
       "changeable": 1
     },
     {
-      "key": "xbpq_影视森林",
-      "name": "🌻森林影视🌻",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "主页url": "https://www.imtlink.com/",
-        "分类": "电影$dianying#电视剧$dsj#综艺$zongyi#动漫$dongman",
-        "搜索url": "https://www.imtlink.com/vodsearch.html?wd={wd}",
-        "分类url": "https://www.imtlink.com/vodshow/{cateId}-{area}-{by}-{class}-----{catePg}---{year}.html"
-      }
-    },
-    {
       "key": "文采影视",
       "name": "文采┃秒播",
       "type": 3,
@@ -1284,6 +1281,17 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://gh-proxy.org/https://github.com/YuanHsing/freed/raw/master/TVBox/MaooXP/lkvod.json",
+      "changeable": 1
+    },
+    {
+      "key": "csp_子子",
+      "name": "🗽┃子子┃2K",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://jihulab.com/dimaston1/4k/-/raw/main/json/%E5%AD%90%E5%AD%90%E5%BD%B1%E8%A7%86.json",
       "changeable": 1
     },
     {
@@ -1765,20 +1773,6 @@
       "changeable": 1
     },
     {
-      "key": "星缘",
-      "name": "星缘 | APP",
-      "type": 3,
-      "api": "csp_AppGet",
-      "searchable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": "https://ys.vidz.asia/yz.txt",
-        "dataKey": "29f93259f461f29c",
-        "dataIv": "29f93259f461f29c"
-      },
-      "quickSearch": 1
-    },
-    {
       "key": "渡渡鸟",
       "name": "渡渡鸟 | 朝鲜族",
       "type": 3,
@@ -1917,6 +1911,19 @@
       "name": "UC | 网盘",
       "type": 3,
       "api": "csp_PanUC",
+      "searchable": 0,
+      "filterable": 0,
+      "changeable": 0,
+      "style": {
+        "type": "list",
+        "ratio": 1.433
+      }
+    },
+    {
+      "key": "百度网盘",
+      "name": "千度 | 云盘",
+      "type": 3,
+      "api": "csp_PanBaidu",
       "searchable": 0,
       "filterable": 0,
       "changeable": 0,
@@ -2306,24 +2313,54 @@
       "changeable": 1
     },
     {
+      "key": "csp_xml_百度",
+      "name": "❤百度",
+      "type": 1,
+      "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "动作片",
+        "喜剧片",
+        "科幻片",
+        "恐怖片",
+        "爱情片",
+        "剧情片",
+        "战争片",
+        "纪录片",
+        "动画电影",
+        "大陆剧",
+        "欧美剧",
+        "犯罪片",
+        "港澳剧",
+        "韩剧",
+        "泰剧",
+        "台湾剧",
+        "日剧",
+        "海外剧",
+        "其他片",
+        "悬疑片",
+        "奇幻片",
+        "动画片",
+        "体育赛事",
+        "国产动漫",
+        "日韩动漫",
+        "欧美动漫",
+        "港台动漫",
+        "海外动漫",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺"
+      ],
+      "changeable": 1
+    },
+    {
       "key": "zuidazy",
       "name": "影视 • 最大",
       "type": 1,
       "api": "https://api.zuidapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1
-    },
-    {
-      "key": "建安采集",
-      "name": "影视 • 建安",
-      "type": 1,
-      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      },
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -2790,16 +2827,6 @@
       }
     },
     {
-      "key": "海洋听书",
-      "name": "👂海洋听书",
-      "type": 3,
-      "api": "https://jihulab.com/yueer/yueera/-/raw/main/9.25/vip/drpy2.min.js",
-      "ext": "https://jihulab.com/yueer/yueera/-/raw/main/9.25/vip/haiyangtingshu.js",
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0
-    },
-    {
       "key": "275听书",
       "name": "275听书",
       "type": 3,
@@ -2807,6 +2834,26 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
+      "changeable": 0
+    },
+    {
+      "key": "戏 曲",
+      "name": "🎈国粹戏曲",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/Blixq.json"
+    },
+    {
+      "key": "海洋听书",
+      "name": "👂海洋听书",
+      "type": 3,
+      "api": "https://jihulab.com/yueer/yueera/-/raw/main/9.25/vip/drpy2.min.js",
+      "ext": "https://jihulab.com/yueer/yueera/-/raw/main/9.25/vip/haiyangtingshu.js",
+      "searchable": 1,
+      "quickSearch": 0,
       "changeable": 0
     },
     {
@@ -2841,16 +2888,6 @@
       "searchable": 1,
       "quickSearch": 0,
       "changeable": 0
-    },
-    {
-      "key": "戏 曲",
-      "name": "🎈国粹戏曲",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/Blixq.json"
     }
   ],
   "lives": [
@@ -2879,9 +2916,9 @@
       "playerType": 2
     },
     {
-      "name": "🎙️YY轮播 ┃ 影视公网",
+      "name": "🐟斗鱼 ┃ 一起看公网",
       "type": 0,
-      "url": "https://sub.ottiptv.cc/yylunbo.m3u",
+      "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
       "playerType": 1,
       "ua": "okhttp/3.15"
     },
@@ -2900,9 +2937,18 @@
       "ua": "okhttp/3.15"
     },
     {
-      "name": "🐟斗鱼 ┃ 一起看公网",
+      "name": "🐎小马综合 ┃ 高清直播",
       "type": 0,
-      "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
+      "url": "https://szyyds.cn/tv/live/x.txt",
+      "playerType": 1,
+      "ua": "okhttp/3.15",
+      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },
+    {
+      "name": "🎵音乐台 ┃ 现场MV",
+      "type": 0,
+      "url": "https://szyyds.cn/tv/live/yy.txt",
       "playerType": 1,
       "ua": "okhttp/3.15"
     },
@@ -2912,15 +2958,6 @@
       "url": "https://z.szyyds.cn/iptv",
       "playerType": 1,
       "ua": "okhttp/3.15"
-    },
-    {
-      "name": "🐎小马综合 ┃ 高清直播",
-      "type": 0,
-      "url": "https://szyyds.cn/tv/live/x.txt",
-      "playerType": 1,
-      "ua": "okhttp/3.15",
-      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
     {
       "name": "feiyang.allinone",
@@ -2970,19 +3007,9 @@
       "url": "Web"
     },
     {
-      "name": "虾米",
+      "name": "okjx",
       "type": 0,
-      "url": "https://jx.xmflv.com/?url=",
-      "ext": {
-        "header": {
-          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
-        }
-      }
-    },
-    {
-      "name": "诺讯",
-      "type": 0,
-      "url": "https://www.nxflv.com/?url=",
+      "url": "https://okjx.cc/?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -3000,16 +3027,6 @@
       }
     },
     {
-      "name": "CK",
-      "type": 0,
-      "url": "https://www.ckplayer.vip/jiexi/?url=",
-      "ext": {
-        "header": {
-          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
-        }
-      }
-    },
-    {
       "name": "M3U8",
       "type": 0,
       "url": "https://jx.m3u8.tv/jiexi/?url=",
@@ -3020,9 +3037,19 @@
       }
     },
     {
-      "name": "云解",
+      "name": "虾米",
       "type": 0,
-      "url": "https://yparse.ik9.cc/index.php?url=",
+      "url": "https://jx.xmflv.com/?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+        }
+      }
+    },
+    {
+      "name": "CK",
+      "type": 0,
+      "url": "https://www.ckplayer.vip/jiexi/?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -3040,9 +3067,9 @@
       }
     },
     {
-      "name": "8090",
+      "name": "云解",
       "type": 0,
-      "url": "https://www.8090g.cn/?url=",
+      "url": "https://yparse.ik9.cc/index.php?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -3060,9 +3087,9 @@
       }
     },
     {
-      "name": "夜幕",
+      "name": "8090",
       "type": 0,
-      "url": "https://yemu.xyz/?url=",
+      "url": "https://www.8090g.cn/?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -3080,9 +3107,9 @@
       }
     },
     {
-      "name": "ikun",
+      "name": "夜幕",
       "type": 0,
-      "url": "https://jx.hls.one/?url=",
+      "url": "https://yemu.xyz/?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -3103,6 +3130,16 @@
       "name": "七七",
       "type": 0,
       "url": "https://jx.77flv.cc/?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+        }
+      }
+    },
+    {
+      "name": "咸鱼",
+      "type": 0,
+      "url": "https://jx.xymp4.cc/?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"

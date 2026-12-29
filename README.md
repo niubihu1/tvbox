@@ -9,7 +9,7 @@
 [![Star 收藏](https://img.shields.io/github/stars/niubihu1/tvbox?style=flat-square&color=gold&label=Star%20%E6%94%B6%E8%97%8F)](https://github.com/niubihu1/tvbox/stargazers)
 [![最近更新](https://img.shields.io/github/last-commit/niubihu1/tvbox?style=flat-square&color=blue&label=%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0)](https://github.com/niubihu1/tvbox/commits/main)
 [![接口状态](https://img.shields.io/badge/接口状态-高速存活-brightgreen?style=flat-square)](https://github.com/niubihu1/tvbox)
-[![精选站源](https://img.shields.io/badge/精选站源-197%20站-blue?style=flat-square)](./1.json)
+[![精选站源](https://img.shields.io/badge/精选站源-198%20站-blue?style=flat-square)](./1.json)
 [![聚搜支持](https://img.shields.io/badge/聚搜换源-148%20站-ff69b4?style=flat-square)](./1.json)
 [![公网直播](https://img.shields.io/badge/直播线路-14%20路%20(9公网)-orange?style=flat-square)](./live.txt)
 [![安全门禁](https://img.shields.io/badge/Gatekeeper-10%20项全过-red?style=flat-square)](./1.json)
@@ -98,7 +98,7 @@ https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.jso
 
 | 模块 | 当前规格 | 核心说明 |
 | :--- | :--- | :--- |
-| **点播站源** | **197 站**（180 可搜 / 148 聚搜） | 在线免登 **97** + 4K 网盘 **39** + 无广告 CMS 采集 **22** + 特色专区 **39** |
+| **点播站源** | **198 站**（180 可搜 / 148 聚搜） | 在线免登 **98** + 4K 网盘 **39** + 无广告 CMS 采集 **22** + 特色专区 **39** |
 | **首屏排位** | **豆瓣开屏 + 配置中心 + 旗舰在线连环阵** | `#0 豆瓣热播`、`#1 配置中心`、`#2 厂长影视` + 优质免登秒播旗舰矩阵 |
 | **Spider 核心** | **`easy12.28.png` 官方直连 CDN（0 外挂 Jar）** | 腾讯云 EdgeOne 官方极速直连 CDN（附 `;md5;` 指纹），本地与仓库高可用双轨备份，免疫反代屏蔽 |
 | **外部脚本库** | **`JS / PY / JSON` 规则全量自托管镜像** | 同步自托管镜像全部官方脚本与课堂规则，彻底消除外部域名单点失效 |
