@@ -46,7 +46,7 @@ https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.jso
   https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/自用仓库.txt
   ```
 
-* **📺 独立电视直播**（[`live.txt`](./live.txt) · 1,999 条直播流 · 适用 TVBox / TiviMate / APTV / PotPlayer）
+* **📺 独立电视直播**（[`live.txt`](./live.txt) · 1,964 条直播流 · 适用 TVBox / TiviMate / APTV / PotPlayer）
   ```text
   https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/live.txt
   ```
@@ -102,7 +102,7 @@ https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.jso
 | **首屏排位** | **豆瓣开屏 + 配置中心 + 旗舰在线连环阵** | `#0 豆瓣热播`、`#1 配置中心`、`#2 厂长影视` + 优质免登秒播旗舰矩阵 |
 | **Spider 核心** | **`easy01.02.png` 官方直连 CDN（0 外挂 Jar）** | 腾讯云 EdgeOne 官方极速直连 CDN（附 `;md5;` 指纹），本地与仓库高可用双轨备份，免疫反代屏蔽 |
 | **外部脚本库** | **`JS / PY / JSON` 规则全量自托管镜像** | 同步自托管镜像全部官方脚本与课堂规则，彻底消除外部域名单点失效 |
-| **电视直播** | **14 路直播列表** / [`live.txt`](./live.txt) 1,999 流 | 含 **9 路实测可用公网直播** + 5 路本地飞羊（`127.0.0.1:35457`），带 EPG/台标 |
+| **电视直播** | **14 路直播列表** / [`live.txt`](./live.txt) 1,964 流 | 含 **9 路实测可用公网直播** + 5 路本地飞羊（`127.0.0.1:35457`），带 EPG/台标 |
 | **视频解析** | **15 路** | 首位通用 `Web` 聚合 + **14 路测速优选解析**（已自动过滤失效 `type: 1` 接口） |
 | **观影配套** | **弹幕 + 去广告 + DoH** | 原生 `9978` 实时弹幕、**6 条**去广告切片规则、**7 组**抗污染 DoH |
 | **工程兼容** | **零重复 Key · 零相对路径 · 全 ASCII URL** | `dupK=0`、`rel=0`、`nonAsc=0`，老旧盒子 OkHttp 稳定加载不崩溃 |
